@@ -1,29 +1,26 @@
-# React `useMemo` Hook
+# React.memo
 
-## 📌 What is `useMemo`?
-
-`useMemo` is a React Hook that **memoizes** (caches) the result of a calculation so that it is **only recalculated when its dependencies change**.
-
-It helps improve performance by avoiding expensive computations on every render.
+`React.memo` is a higher-order component in React used to **optimize performance** by preventing unnecessary re-renders of functional components.
 
 ---
 
-## 🧠 Why use `useMemo`?
+## 📌 What is React.memo?
 
-React components re-render often. If a component performs:
-- heavy calculations
-- data filtering
-- sorting large arrays
+`React.memo` memoizes a component.  
+This means the component will **re-render only when its props change**.
 
-those calculations may run **every render**, even when the inputs haven’t changed.
-
-`useMemo` prevents unnecessary recalculations.
+By default, React performs a **shallow comparison** of props.
 
 ---
 
-## 🧩 Syntax
+## ✅ Basic Example
 
-```js
-const memoizedValue = useMemo(() => {
-  return computeExpensiveValue(a, b);
-}, [a, b]);
+```jsx
+import React from 'react';
+
+const Children = React.memo(({ buttonName }) => {
+  console.log('function call');
+  return <button>{buttonName}</button>;
+});
+
+export default Children;

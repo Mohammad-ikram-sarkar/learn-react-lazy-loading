@@ -1,32 +1,23 @@
-import { useMemo, useState } from 'react'
-
+import { useState } from 'react'
+import reactLogo from './assets/react.svg'
+import viteLogo from '/vite.svg'
 import './App.css'
+import Children from './Children'
 
 function App() {
   const [count, setCount] = useState(0)
-  const [value , setvalue  ] = useState(5)
-
-function expensive(num) {
-    console.log('inside call')
-    for(let i=0 ; i<=1000000000; i++ ) {}
-    return num*4;
-
-
+  const hendelcount = () => {
+    setCount(count+1)
 
   }
-  let double = useMemo(() => expensive(value),[value]) 
 
   return (
     <>
-      <button onClick={() => setCount(count+1)}>
-        increment
-      </button>
-      <div>
-        count: {count}
-      </div>
-   
-
- 
+    
+    <button onClick={hendelcount}>increment</button>
+    <div>{count}</div>
+    <Children buttonName="click me"></Children>
+      
     </>
   )
 }
