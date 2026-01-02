@@ -1,22 +1,30 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+
+
 import './App.css'
-import Children from './Children'
 
+import { Suspense,useState ,lazy} from 'react'
+// import Children from './Children'
+const Children = lazy(() => import("./Children"))
 function App() {
-  const [count, setCount] = useState(0)
-  const hendelcount = () => {
-    setCount(count+1)
+  const [load , setload] = useState(false) 
 
-  }
 
   return (
     <>
     
-    <button onClick={hendelcount}>increment</button>
-    <div>{count}</div>
-    <Children buttonName="click me"></Children>
+   
+    {/* {
+     load ?     <Children ></Children> : null
+    } */}
+        <button onClick={() => setload(true)}>loading</button>
+
+
+    {
+      load ? <Suspense fallback={<h1>loading .....</h1>
+      }> <Children /> </Suspense> : null
+    }
+
+
       
     </>
   )

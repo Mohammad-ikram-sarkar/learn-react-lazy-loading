@@ -1,11 +1,75 @@
 import React from 'react';
 
-const Children = React.memo((props) => {
-    console.log("function call ")
+ const Children = () => {
     return (
-      <button>{props.buttonName}</button>
-    );
-}
-);
+        <div>
+            <h1>chidren  lazy loading </h1>
+              <h1>chidren  lazy loading </h1>  <h1>chidren  lazy loading </h1>
+                <h1>chidren  lazy loading </h1>
+                  <h1>chidren  lazy loading </h1>
+                    <h1>chidren  lazy loading </h1>
+                      <h1>chidren  lazy loading </h1>
+                        <h1>chidren  lazy loading </h1>
+                          <h1>chidren  lazy loading </h1>
+                            <h1>chidren  lazy loading </h1>
+                              <h1>chidren  lazy loading </h1>
+                                <h1>chidren  lazy loading </h1>
+                                  <h1>chidren  lazy loading </h1>
+                                    <h1>chidren  lazy loading </h1>
+                                      <h1>chidren  lazy loading </h1>
+                                        <h1>chidren  lazy loading </h1>
 
-export default Children;
+
+                                          <h1>chidren  lazy loading </h1>
+
+                                            <h1>chidren  lazy loading </h1>
+                                              <h1>chidren  lazy loading </h1>  <h1>chidren  lazy loading </h1>  <h1>chidren  lazy loading </h1>
+                                              <h1>chidren  lazy loading </h1>
+                                               <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1>
+                                                <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1>
+
+                                                 <h1>chidren  lazy loading </h1>
+                                                  <h1>chidren  lazy loading </h1>
+                                                   <h1>chidren  lazy loading </h1>
+                                                    <h1>chidren  lazy loading </h1>
+
+                                                     <h1>chidren  lazy loading </h1>
+                                                      <h1>chidren  lazy loading </h1>
+                                                       <h1>chidren  lazy loading </h1>
+
+                                                        <h1>chidren  lazy loading </h1>
+                                                         <h1>chidren  lazy loading </h1>
+
+
+                                                          <h1>chidren  lazy loading </h1>
+
+                                                           <h1>chidren  lazy loading </h1>
+
+                                                            <h1>chidren  lazy loading </h1>
+                                                             <h1>chidren  lazy loading </h1>
+                                                              <h1>chidren  lazy loading </h1>
+                                                               <h1>chidren  lazy loading </h1>
+
+
+                                                                <h1>chidren  lazy loading </h1>
+
+                                                                 <h1>chidren  lazy loading </h1>
+                                                                  <h1>chidren  lazy loading </h1>
+                                                                   <h1>chidren  lazy loading </h1>
+
+                                                                    <h1>chidren  lazy loading </h1>
+                                                                     <h1>chidren  lazy loading </h1> <h1>chidren  lazy loading </h1>
+                                                                      <h1>chidren  lazy loading </h1>
+                                                                       <h1>chidren  lazy loading </h1>
+                                                                        <h1>chidren  lazy loading </h1>
+                                                                         <h1>chidren  lazy loading </h1>
+                                                                          <h1>chidren  lazy loading </h1>
+
+
+                                            
+                                            
+        </div>
+    );
+};
+
+export default Children
